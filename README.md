@@ -34,7 +34,7 @@ Single file, no dependencies, plain HTML/CSS/JS, about 1.2 MB.
 
 ## 许可 / Licence
 
-采用 **CC BY-NC-SA 4.0**：署名、非商业、相同方式共享。详见 [LICENSE](LICENSE)。
+采用 **CC BY-NC-SA 4.0**（`SPDX-License-Identifier: CC-BY-NC-SA-4.0`）：署名、非商业、相同方式共享。详见 [LICENSE](LICENSE)。
 
 Licensed under **CC BY-NC-SA 4.0**: attribution, non-commercial, share-alike. See [LICENSE](LICENSE).
 
