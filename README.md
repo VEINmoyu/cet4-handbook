@@ -22,6 +22,8 @@
 
 ## 怎么用 / How to use
 
+**直接在线看 / Open it online** — <https://veinmoyu.github.io/cet4-handbook/>
+
 1. 下载 `CET4.html` · Download `CET4.html`
 2. 双击打开，或者把它拖进浏览器 · Double-click it, or drag it into any browser
 3. 顶部四个标签页切换：资料 / 技巧 / 作文押题 / 抽测 · Four tabs across the top: Materials / Techniques / Writing / Quiz
